@@ -26,7 +26,7 @@ async function startServer() {
 
         console.log("Conexión con PostgreSQL realizada correctamente");
 
-        app.listen(PORT, () => {
+        app.listen(3000, () => {
             console.log(`Servidor escuchando en el puerto ${PORT}`);
         });
 

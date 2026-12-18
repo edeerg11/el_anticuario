@@ -3,14 +3,14 @@ services:
     build: ./server
 
     env_file:
-      - ./server/.env
+      - .env
 
     environment:
       POSTGRES_HOST: postgres
       POSTGRES_PORT: "5432"
 
     ports:
-      - "127.0.0.1:${PORT}:${PORT}"
+      - "${PORT}:3000"
 
     depends_on:
       postgres:
@@ -18,14 +18,15 @@ services:
 
   postgres:
     image: postgres:18
-
+    env_file:
+      - .env
     environment:
       POSTGRES_DB: ${POSTGRES_DB}
       POSTGRES_USER: ${POSTGRES_USER}
       POSTGRES_PASSWORD: ${POSTGRES_PASSWORD}
 
     ports:
-      - "127.0.0.1:${POSTGRES_PORT}:5432"
+      - "${POSTGRES_PORT}:5432"
 
     volumes:
       - postgres_data:/var/lib/postgresql
