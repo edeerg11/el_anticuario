@@ -92,3 +92,26 @@ docker compose --env-file server/.env down
 ## Estado
 
 Proyecto en fase de desarrollo.
+
+### 3. Cargar los datos iniciales (seed)
+
+Con PostgreSQL en marcha, desde la carpeta `server`:
+
+```bash
+cd server
+npm ci
+npm run seed
+```
+
+El script crea la tabla `pieces` si no existe y la llena con:
+
+- Las antigüedades de `server/src/data/antiguedades.json`.
+- Artículos de las categorías `furniture` y `home-decoration` de [DummyJSON](https://dummyjson.com).
+
+Se puede ejecutar varias veces: las piezas que ya existen se actualizan, no se duplican.
+
+Para comprobar los datos:
+
+```bash
+docker compose --env-file server/.env exec postgres psql -U anticuario -d el_anticuario -c "SELECT id, titulo, precio, modo FROM pieces;"
+```
