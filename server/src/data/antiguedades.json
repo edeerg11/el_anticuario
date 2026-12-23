@@ -1,0 +1,166 @@
+{
+  "antiguedades": [
+    {
+      "id": 1,
+      "titulo": "Reloj de bolsillo de plata",
+      "descripcion": "Reloj de bolsillo con tapa grabada a mano y esfera esmaltada.",
+      "historia": "Fabricado en Suiza hacia 1890, perteneció a un relojero de Barcelona que lo conservó toda su vida.",
+      "epoca": "Siglo XIX",
+      "material": "Plata",
+      "fotos": [],
+      "precio": 450
+    },
+    {
+      "id": 2,
+      "titulo": "Lámpara Art Déco de latón",
+      "descripcion": "Lámpara de sobremesa con pantalla de cristal opalino.",
+      "historia": "Procede de un hotel de París de los años 30, restaurada conservando sus piezas originales.",
+      "epoca": "Art Déco",
+      "material": "Latón y cristal",
+      "fotos": [],
+      "precio": 900,
+      "subasta": {
+        "precioSalida": 500,
+        "diasHastaCierre": 3
+      }
+    },
+    {
+      "id": 3,
+      "titulo": "Gramófono de bocina",
+      "descripcion": "Gramófono de manivela con bocina de latón y caja de roble. Funciona y conserva su aguja original.",
+      "historia": "Animó las veladas de un casino de Bilbao durante los años 20 y se ha conservado en la misma familia desde entonces.",
+      "epoca": "Siglo XX",
+      "material": "Roble y latón",
+      "fotos": [],
+      "precio": 1200,
+      "subasta": {
+        "precioSalida": 650,
+        "diasHastaCierre": 1
+      }
+    },
+    {
+      "id": 4,
+      "titulo": "Cómoda isabelina de caoba",
+      "descripcion": "Cómoda de cuatro cajones con tiradores de bronce y encimera de mármol blanco.",
+      "historia": "Formó parte del dormitorio principal de una casa señorial de Valladolid a mediados del siglo XIX.",
+      "epoca": "Siglo XIX",
+      "material": "Caoba y mármol",
+      "fotos": [],
+      "precio": 2400,
+      "subasta": {
+        "precioSalida": 1400,
+        "diasHastaCierre": 5
+      }
+    },
+    {
+      "id": 5,
+      "titulo": "Silla de madera curvada estilo vienés",
+      "descripcion": "Silla de café con respaldo de lazo y asiento de rejilla natural.",
+      "historia": "Una de las sillas originales de un café de Madrid que cerró sus puertas en los años 60.",
+      "epoca": "Siglo XX",
+      "material": "Haya curvada y rejilla",
+      "fotos": [],
+      "precio": 180
+    },
+    {
+      "id": 6,
+      "titulo": "Baúl de viaje con herrajes",
+      "descripcion": "Baúl de madera forrado en lona, con esquineras de hierro y bandeja interior.",
+      "historia": "Viajó en barco de Vigo a Buenos Aires en 1910 con una familia emigrante y regresó con ella años después.",
+      "epoca": "Siglo XX",
+      "material": "Madera, lona y hierro",
+      "fotos": [],
+      "precio": 320
+    },
+    {
+      "id": 7,
+      "titulo": "Escritorio de persiana",
+      "descripcion": "Escritorio de roble con persiana corredera, casilleros interiores y seis cajones.",
+      "historia": "Perteneció a una notaría de Zaragoza, donde se usó durante más de cincuenta años.",
+      "epoca": "Siglo XIX",
+      "material": "Roble",
+      "fotos": [],
+      "precio": 1650
+    },
+    {
+      "id": 8,
+      "titulo": "Candelabro de bronce de cinco brazos",
+      "descripcion": "Candelabro de bronce cincelado con decoración vegetal.",
+      "historia": "Iluminaba el comedor de un palacete sevillano y se ha conservado con su pátina original.",
+      "epoca": "Siglo XVIII",
+      "material": "Bronce",
+      "fotos": [],
+      "precio": 780
+    },
+    {
+      "id": 9,
+      "titulo": "Quinqué de aceite",
+      "descripcion": "Quinqué con depósito de cristal tallado, mecha regulable y tubo de vidrio.",
+      "historia": "Usado en una casa de labranza asturiana antes de la llegada de la electricidad al valle.",
+      "epoca": "Siglo XIX",
+      "material": "Latón y cristal",
+      "fotos": [],
+      "precio": 140
+    },
+    {
+      "id": 10,
+      "titulo": "Reloj de pared de péndulo",
+      "descripcion": "Reloj de caja de nogal con péndulo visible y sonería de horas y medias.",
+      "historia": "Marcó las horas en la sala de espera de una estación de tren de Castilla durante décadas.",
+      "epoca": "Siglo XIX",
+      "material": "Nogal y latón",
+      "fotos": [],
+      "precio": 590
+    },
+    {
+      "id": 11,
+      "titulo": "Juego de café de porcelana",
+      "descripcion": "Cafetera, lechera, azucarero y seis tazas de porcelana pintada a mano con filo dorado.",
+      "historia": "Regalo de boda de 1925, se usaba solo en ocasiones especiales y por eso ha llegado completo.",
+      "epoca": "Siglo XX",
+      "material": "Porcelana",
+      "fotos": [],
+      "precio": 260
+    },
+    {
+      "id": 12,
+      "titulo": "Licorera de cristal tallado",
+      "descripcion": "Licorera con tapón esmerilado y dos copas a juego, talla en punta de diamante.",
+      "historia": "Procede de la vitrina de un club de caballeros de Barcelona de principios del siglo XX.",
+      "epoca": "Modernismo",
+      "material": "Cristal",
+      "fotos": [],
+      "precio": 210
+    },
+    {
+      "id": 13,
+      "titulo": "Espejo con marco dorado",
+      "descripcion": "Espejo ovalado con marco de madera tallada y dorada al pan de oro.",
+      "historia": "Presidía el recibidor de un piso del ensanche de Valencia y conserva su luna original.",
+      "epoca": "Siglo XIX",
+      "material": "Madera dorada y vidrio",
+      "fotos": [],
+      "precio": 870
+    },
+    {
+      "id": 14,
+      "titulo": "Máquina de escribir de oficina",
+      "descripcion": "Máquina de escribir mecánica con teclado QWERTY y carro completo. Funciona correctamente.",
+      "historia": "Se usó para redactar la correspondencia de un periódico local de Galicia durante los años 40.",
+      "epoca": "Siglo XX",
+      "material": "Acero",
+      "fotos": [],
+      "precio": 230
+    },
+    {
+      "id": 15,
+      "titulo": "Cámara fotográfica de fuelle",
+      "descripcion": "Cámara plegable de fuelle de cuero con objetivo original y obturador mecánico.",
+      "historia": "Perteneció a un fotógrafo ambulante que retrataba bodas y comuniones por los pueblos de La Rioja.",
+      "epoca": "Siglo XX",
+      "material": "Cuero, madera y metal",
+      "fotos": [],
+      "precio": 340
+    }
+  ]
+}
