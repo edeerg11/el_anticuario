@@ -9,7 +9,8 @@ const UN_DIA = 24 * 60 * 60 * 1000; // en milisegundos
 // Convierte una antigüedad del JSON en una pieza para la base de datos
 export function adaptarAntiguedad(antiguedad){
     const pieza = {
-        tirulo: antiguedad.titulo,
+        titulo: antiguedad.titulo,
+        tipo: "antiguedad",
         descripcion: antiguedad.descripcion,
         historia: antiguedad.historia,
         epoca: antiguedad.epoca,

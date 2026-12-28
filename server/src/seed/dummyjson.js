@@ -9,6 +9,7 @@ const CATEGORIAS = ["furniture", "home-decoration"];
 export function adaptarArticulo(producto) {
     return {
         titulo: producto.title,
+        tipo: "articulo",
         descripcion: producto.description,
         historia: null, // DummyJSON no trae historia
         epoca: "Contemporáneo",  // ni época: son artículos modernos

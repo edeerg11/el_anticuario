@@ -6,6 +6,12 @@ const Piece = sequelize.define("Piece", {
         type: DataTypes.STRING,
         allowNull: false
     },
+      // "antiguedad" (nuestro JSON) y "articulo" (DummyJSON)
+    tipo: {
+        type: DataTypes.ENUM("antiguedad", "articulo"),
+        allowNull: false,
+        defaultValue: "antiguedad"
+    },
     descripcion: {
         type: DataTypes.TEXT
     },
