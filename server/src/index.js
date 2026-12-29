@@ -2,6 +2,7 @@ import express from "express";
 import cors from "cors";
 import dotenv from "dotenv";
 import sequelize from "./config/db.js";
+import adminPiecesRoutes from "./routes/adminPieces.routes.js";
 
 dotenv.config();
 
@@ -20,13 +21,21 @@ app.get("/api/health", (req, res) => {
     });
 });
 
+// Rutas del panel de administración de piezas
+app.use("/api/admin/pieces", adminPiecesRoutes);
+
 async function startServer() {
     try {
         await sequelize.authenticate();
 
         console.log("Conexión con PostgreSQL realizada correctamente");
 
-        app.listen(3000, () => {
+        app.listen(PORT, (error) => {
+            // En Express 5, si el puerto está ocupado, el error llega aquí
+            if (error) {
+                console.error(`No se pudo arrancar en el puerto ${PORT}:`, error.message);
+                process.exit(1);
+            }
             console.log(`Servidor escuchando en el puerto ${PORT}`);
         });
 
