@@ -31,7 +31,12 @@ export default function Login() {
     }
 
     if (isAuthenticated) {
-        return <Navigate to="/" replace />;
+        return (
+            <Navigate
+                to={location.state?.from || "/"}
+                replace
+            />
+        );
     }
 
     return (
