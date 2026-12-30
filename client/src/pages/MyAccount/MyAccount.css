@@ -70,3 +70,24 @@
 .account-card a {
     color: #60452e;
 }
+
+.account-actions {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 1rem;
+}
+
+.account-logout {
+    padding: 0.75rem 1rem;
+    background-color: #60452e;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.account-logout:hover {
+    background-color: #483420;
+}
