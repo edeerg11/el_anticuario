@@ -1,4 +1,4 @@
-.login-page {
+.auth-page {
     display: grid;
     place-items: center;
     min-height: 80vh;
@@ -6,7 +6,7 @@
     color: #30261f;
 }
 
-.login-card {
+.auth-card {
     box-sizing: border-box;
     width: 100%;
     max-width: 420px;
@@ -17,23 +17,24 @@
     text-align: left;
 }
 
-.login-card h1 {
+.auth-card h1 {
     margin: 0 0 1.5rem;
     font-size: 1.8rem;
+    color: #30261f;
 }
 
-.login-card form {
+.auth-card form {
     display: flex;
     flex-direction: column;
     gap: 0.75rem;
     margin-bottom: 1.25rem;
 }
 
-.login-card label {
+.auth-card label {
     font-weight: 600;
 }
 
-.login-card input {
+.auth-card input {
     box-sizing: border-box;
     width: 100%;
     padding: 0.85rem;
@@ -44,7 +45,7 @@
     font-size: 1rem;
 }
 
-.login-card button {
+.auth-card button {
     margin-top: 0.75rem;
     background-color: #60452e;
     color: white;
@@ -52,16 +53,32 @@
     border-radius: 6px;
 }
 
-.login-card button:disabled {
+.auth-card button:disabled {
     opacity: 0.6;
     cursor: wait;
 }
 
-.login-card a {
+.auth-card a {
     color: #60452e;
 }
 
-.login-error {
+.auth-card .password-visibility input {
+    width: auto;
+    margin: 0;
+}
+
+.auth-success {
+    color: #276749;
+    margin-bottom: 1rem;
+}
+
+.auth-error {
     color: #a32121;
     margin: 0;
+}
+
+.password-visibility {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
 }
