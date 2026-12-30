@@ -1,0 +1,93 @@
+.account-page {
+    display: grid;
+    place-items: center;
+    min-height: 80vh;
+    padding: 1.5rem;
+    color: #30261f;
+}
+
+.account-card {
+    box-sizing: border-box;
+    width: 100%;
+    max-width: 520px;
+    padding: 2rem;
+    background-color: #faf6ef;
+    border: 1px solid #d6c6b3;
+    border-radius: 12px;
+    text-align: left;
+}
+
+.account-card h1 {
+    font-size: 1.8rem;
+    color: #30261f;
+    margin: 0 0 1.5rem;
+}
+
+.account-profile {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+}
+
+.account-avatar {
+    display: grid;
+    place-items: center;
+    width: 72px;
+    height: 72px;
+    flex-shrink: 0;
+    border-radius: 50%;
+    background-color: #60452e;
+    color: white;
+    font-size: 2rem;
+    object-fit: cover;
+}
+
+.account-profile h2 {
+    margin: 0;
+    color: #30261f;
+}
+
+.account-profile p {
+    margin: 0.25rem 0;
+}
+
+.account-details {
+    padding: 1.25rem 0;
+    margin: 1.5rem 0;
+    border-top: 1px solid #d6c6b3;
+    border-bottom: 1px solid #d6c6b3;
+}
+
+.account-details dt {
+    font-weight: 600;
+}
+
+.account-details dd {
+    margin: 0.5rem 0 0;
+    overflow-wrap: anywhere;
+}
+
+.account-card a {
+    color: #60452e;
+}
+
+.account-actions {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 1rem;
+}
+
+.account-logout {
+    padding: 0.75rem 1rem;
+    background-color: #60452e;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.account-logout:hover {
+    background-color: #483420;
+}
