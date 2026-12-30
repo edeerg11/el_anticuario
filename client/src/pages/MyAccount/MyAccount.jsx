@@ -80,7 +80,17 @@ export default function MyAccount() {
                     <dd>{profile.email}</dd>
                 </dl>
 
-                <Link to="/">Volver al inicio</Link>
+                <div className="account-actions">
+                    <Link to="/">Volver al inicio</Link>
+
+                    <button
+                        type="button"
+                        className="account-logout"
+                        onClick={logout}
+                    >
+                        Cerrar sesión
+                    </button>
+                </div>
             </section>
         </main>
     );
